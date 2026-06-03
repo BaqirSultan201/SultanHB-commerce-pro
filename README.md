@@ -294,7 +294,7 @@ Create a `.env` file:
 MONGO_URI=your_mongodb_connection
 FORMSPREE_ENDPOINT=https://formspree.io/f/mwvzzerv
 ADMIN_USERNAME=admin
-ADMIN_PASSWORD=SultanHB@2025
+ADMIN_PASSWORD=ASK
 ```
 
 ---
